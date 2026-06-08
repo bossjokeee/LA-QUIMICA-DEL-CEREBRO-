@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Química del Cerebro, las Neuronas y las Emociones</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --color-principal:#1f4e79;
+    --color-secundario:#4f7cac;
+    --fondo:#eef5fb;
+    --tarjeta:#ffffff;
+    --texto:#2c3e50;
+    --sombra:0 10px 25px rgba(0,0,0,.08);
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,sans-serif;
+    background:linear-gradient(135deg,#f4f8fc,#e8f1f8);
+    color:var(--texto);
+    padding:30px 20px;
+}
+
+h1{
+    text-align:center;
+    color:var(--color-principal);
+    font-size:clamp(2rem,5vw,3.2rem);
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.intro{
+    max-width:1000px;
+    margin:auto;
+    margin-bottom:40px;
+    text-align:center;
+    font-size:1.15rem;
+    line-height:1.8;
+}
+
+.contenedor{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:30px;
+}
+
+.tarjeta{
+    background:var(--tarjeta);
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:var(--sombra);
+    transition:.35s ease;
+    display:flex;
+    flex-direction:column;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.tarjeta a{
+    display:block;
+    padding:25px 25px 10px;
+    text-decoration:none;
+    font-size:1.6rem;
+    font-weight:700;
+    color:var(--color-principal);
+    transition:.3s;
+}
+
+.tarjeta a:hover{
+    color:var(--color-secundario);
+}
+
+.tarjeta p{
+    padding:0 25px 20px;
+    text-align:justify;
+    line-height:1.8;
+    font-size:1rem;
+}
+
+.imagen,
+.Imagen{
+    width:100%;
+    height:auto;
+    max-height:500px;
+    object-fit:contain;
+    display:block;
+    background:#f7f9fc;
+    border-top:1px solid #edf2f7;
+}
+
+/* Si deseas que todas las imágenes llenen el espacio visual */
+.tarjeta img{
+    width:100%;
+    aspect-ratio:16/10;
+    object-fit:cover;
+    display:block;
+}
+
+/* Ajustes para imágenes verticales */
+.tarjeta img[src*="jpg"],
+.tarjeta img[src*="jpeg"],
+.tarjeta img[src*="png"]{
+    object-position:center;
+}
+
+@media (max-width:768px){
+
+    body{
+        padding:20px 15px;
+    }
+
+    .contenedor{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .tarjeta a{
+        font-size:1.35rem;
+    }
+
+    .tarjeta p{
+        font-size:.98rem;
+    }
+
+    .tarjeta img{
+        aspect-ratio:4/3;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>LA QUÍMICA DEL CEREBRO, LAS NEURONAS Y LAS EMOCIONES</h1>
+
+<p class="intro">
+El estudio del cerebro y de las emociones permite comprender cómo pensamos,
+aprendemos, sentimos y actuamos. Esta página reúne conceptos fundamentales
+sobre neurociencia, sistema nervioso y sistema endocrino.
+</p>
+
+<div class="contenedor">
+
+<div class="tarjeta">
+<a href="Sistema nervioso central.html">Sistema Nervioso Central</a>
+<p>El Sistema Nervioso Central (SNC) está formado por el cerebro y la médula espinal. Es el centro de control del organismo, encargado de recibir información de los sentidos, procesarla y coordinar respuestas. El cerebro participa en funciones complejas como la memoria, el aprendizaje, el lenguaje, el razonamiento y las emociones. La médula espinal transmite señales entre el cerebro y el resto del cuerpo y controla actos reflejos que permiten respuestas rápidas ante ciertos estímulos.</p>
+<img src="galaxia.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="Planetas.html">Neurotransmisores</a>
+<p>Los neurotransmisores son sustancias químicas que permiten la comunicación entre las neuronas. La dopamina se relaciona con la motivación y la recompensa; la serotonina influye en el estado de ánimo; la acetilcolina participa en la memoria y el aprendizaje; y la noradrenalina interviene en la atención y la respuesta al estrés. Estas sustancias son esenciales para el correcto funcionamiento del sistema nervioso y el comportamiento humano.</p>
+<img src="planetas.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="sistema solar.html">Sistema Nervioso Periférico</a>
+<p>El Sistema Nervioso Periférico conecta el cerebro y la médula espinal con el resto del cuerpo. Está formado por nervios y ganglios que transportan información sensorial y motora. Se divide en sistema somático, responsable de los movimientos voluntarios, y sistema autónomo, encargado de funciones involuntarias como la respiración, la digestión y el ritmo cardíaco.</p>
+<img src="sistema solar.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="estrella.html">Sistema Endocrino</a>
+<p>El sistema endocrino está compuesto por glándulas que producen hormonas. Estas sustancias químicas regulan procesos como el crecimiento, el metabolismo, la reproducción, el sueño y las emociones. Entre las glándulas principales se encuentran la hipófisis, la tiroides, las suprarrenales y el páncreas. Su trabajo coordinado permite mantener el equilibrio interno del organismo.</p>
+<img src="estrellas.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="agujeros negros.html">Anatomía de las Glándulas y Hormonas</a>
+<p>Las glándulas endocrinas producen hormonas específicas que actúan sobre órganos y tejidos. La tiroides regula el metabolismo, el páncreas controla los niveles de glucosa mediante la insulina y el glucagón, mientras que las glándulas suprarrenales producen adrenalina y cortisol. Estas hormonas ayudan al cuerpo a adaptarse a cambios internos y externos.</p>
+<img src="agujero negro.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="Endorfinas.html">Endorfinas</a>
+<p>Las endorfinas son sustancias químicas producidas naturalmente por el cerebro. Funcionan como analgésicos naturales que reducen la percepción del dolor y generan sensaciones de bienestar. Se liberan durante el ejercicio físico, la risa, la música, la convivencia social y otras actividades placenteras. Su presencia contribuye a mejorar la salud mental y emocional.</p>
+<img src="endorfinas.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="Disfuncion Hormonal.html">Disfunción Hormonal</a>
+<p>La disfunción hormonal ocurre cuando una o varias hormonas se producen en exceso o en cantidades insuficientes. Esto puede provocar síntomas como cansancio, cambios de peso, alteraciones del sueño, ansiedad, depresión o problemas de crecimiento. Entre las enfermedades relacionadas se encuentran el hipotiroidismo, el hipertiroidismo y la diabetes.</p>
+<img src="disfuncion hormonal.jpg" class="imagen">
+</div>
+
+<div class="tarjeta">
+<a href="Emocion y Motivacion.html">Emoción y Motivación</a>
+<p>Las emociones son respuestas psicológicas y fisiológicas que aparecen ante diferentes situaciones. La motivación es la fuerza que impulsa a las personas a actuar y alcanzar metas. Ambos procesos están estrechamente relacionados y dependen de la actividad de distintas áreas cerebrales y neurotransmisores. Comprenderlos ayuda a explicar la conducta humana y la toma de decisiones.</p>
+<img src="emocion y motivacion.jpg" class="imagen">
+</div>
+
+</div>
+</body>
+</html>

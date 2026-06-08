@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Endocrino</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --fondo:#eef4f9;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.97);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.2rem,5vw,3.5rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:130px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s ease;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+
+    .tabla{
+        font-size:.9rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Sistema Endocrino</h1>
+
+<p class="parrafo">
+El sistema endocrino es el conjunto de glándulas y órganos encargados de producir hormonas. Estas sustancias químicas viajan por la sangre y regulan funciones fundamentales del cuerpo humano como el crecimiento, el metabolismo, la reproducción, el sueño, las emociones y la respuesta al estrés. Gracias a este sistema, el organismo puede coordinar múltiples procesos y mantener el equilibrio interno necesario para la vida.
+</p>
+
+<img src="estrellas.jpg" alt="Sistema Endocrino" class="Imagen">
+
+<h2 class="subtitulo">¿Qué es el Sistema Endocrino?</h2>
+
+<p class="parrafo">
+El sistema endocrino está formado por diversas glándulas distribuidas por todo el cuerpo. Cada una produce hormonas específicas que actúan sobre órganos o tejidos llamados órganos diana. Estas hormonas funcionan como mensajeros químicos que permiten la comunicación entre diferentes partes del organismo.
+</p>
+
+<div class="caja">
+<p>
+El sistema endocrino trabaja en conjunto con el sistema nervioso para coordinar funciones corporales y mantener la homeostasis, es decir, el equilibrio interno del cuerpo.
+</p>
+</div>
+
+<h2 class="subtitulo">Principales Glándulas Endocrinas</h2>
+
+<table class="tabla">
+
+<tr>
+<th>Glándula</th>
+<th>Función Principal</th>
+</tr>
+
+<tr>
+<td>Hipotálamo</td>
+<td>Coordina la relación entre el sistema nervioso y endocrino.</td>
+</tr>
+
+<tr>
+<td>Hipófisis</td>
+<td>Controla la actividad de otras glándulas endocrinas.</td>
+</tr>
+
+<tr>
+<td>Tiroides</td>
+<td>Regula el metabolismo y el crecimiento.</td>
+</tr>
+
+<tr>
+<td>Paratiroides</td>
+<td>Controla los niveles de calcio y fósforo.</td>
+</tr>
+
+<tr>
+<td>Suprarrenales</td>
+<td>Participan en la respuesta al estrés.</td>
+</tr>
+
+<tr>
+<td>Páncreas</td>
+<td>Regula la glucosa mediante insulina y glucagón.</td>
+</tr>
+
+<tr>
+<td>Ovarios</td>
+<td>Producen estrógenos y progesterona.</td>
+</tr>
+
+<tr>
+<td>Testículos</td>
+<td>Producen testosterona.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Hipotálamo</h2>
+
+<p class="parrafo">
+El hipotálamo es una pequeña estructura ubicada en el cerebro que conecta el sistema nervioso con el sistema endocrino. Regula funciones esenciales para la supervivencia y controla la actividad de la hipófisis.
+</p>
+
+<ul>
+<li>Temperatura corporal.</li>
+<li>Hambre y saciedad.</li>
+<li>Sed.</li>
+<li>Sueño.</li>
+<li>Emociones.</li>
+<li>Respuesta al estrés.</li>
+</ul>
+
+<h2 class="subtitulo">Hipófisis o Glándula Maestra</h2>
+
+<p class="parrafo">
+La hipófisis, también conocida como glándula pituitaria, es considerada la glándula maestra porque controla el funcionamiento de muchas otras glándulas endocrinas. Produce hormonas relacionadas con el crecimiento, la reproducción, la lactancia y el metabolismo.
+</p>
+
+<img src="estrellas2.jpg" alt="Glándulas Endocrinas" class="imagen">
+
+<h2 class="subtitulo">Tiroides y Paratiroides</h2>
+
+<p class="parrafo">
+La tiroides se encuentra en la parte frontal del cuello y produce hormonas que regulan la velocidad del metabolismo corporal. Estas hormonas influyen en la temperatura corporal, el consumo de energía y el crecimiento.
+</p>
+
+<p class="parrafo">
+Las glándulas paratiroides, ubicadas detrás de la tiroides, regulan los niveles de calcio y fósforo en la sangre, elementos esenciales para la salud de huesos, músculos y nervios.
+</p>
+
+<h2 class="subtitulo">Glándulas Suprarrenales</h2>
+
+<p class="parrafo">
+Las glándulas suprarrenales se encuentran encima de cada riñón y producen hormonas como la adrenalina y el cortisol. Estas hormonas preparan al cuerpo para responder ante situaciones de peligro, estrés o emergencia.
+</p>
+
+<ul>
+<li>Aumentan la frecuencia cardíaca.</li>
+<li>Incrementan la presión arterial.</li>
+<li>Movilizan reservas de energía.</li>
+<li>Ayudan a enfrentar situaciones de estrés.</li>
+</ul>
+
+<h2 class="subtitulo">Páncreas</h2>
+
+<p class="parrafo">
+El páncreas tiene funciones digestivas y endocrinas. Produce dos hormonas fundamentales:
+</p>
+
+<ul>
+<li><strong>Insulina:</strong> disminuye los niveles de glucosa en la sangre.</li>
+<li><strong>Glucagón:</strong> aumenta los niveles de glucosa cuando son demasiado bajos.</li>
+</ul>
+
+<p class="parrafo">
+El correcto equilibrio entre estas hormonas permite mantener niveles adecuados de azúcar en la sangre.
+</p>
+
+<h2 class="subtitulo">Glándulas Reproductoras</h2>
+
+<p class="parrafo">
+Los ovarios y los testículos forman parte del sistema endocrino porque producen hormonas sexuales que regulan la reproducción y el desarrollo de características sexuales secundarias.
+</p>
+
+<ul>
+<li><strong>Estrógenos:</strong> participan en el desarrollo femenino.</li>
+<li><strong>Progesterona:</strong> regula el ciclo menstrual y el embarazo.</li>
+<li><strong>Testosterona:</strong> favorece el desarrollo masculino y la producción de espermatozoides.</li>
+</ul>
+
+<h2 class="subtitulo">Funcionamiento del Sistema Endocrino</h2>
+
+<p class="parrafo">
+Las glándulas endocrinas liberan hormonas directamente al torrente sanguíneo. Una vez en la sangre, estas sustancias viajan hasta los órganos diana donde producen respuestas específicas. Este proceso permite coordinar actividades corporales de manera precisa y eficiente.
+</p>
+
+<p class="parrafo">
+La mayoría de las hormonas funcionan mediante mecanismos de retroalimentación negativa, que ayudan a mantener niveles estables dentro del organismo.
+</p>
+
+<h2 class="subtitulo">Importancia de la Homeostasis</h2>
+
+<p class="parrafo">
+La homeostasis es la capacidad del cuerpo para mantener condiciones internas estables a pesar de los cambios externos. El sistema endocrino participa activamente en este proceso regulando:
+</p>
+
+<ul>
+<li>Temperatura corporal.</li>
+<li>Niveles de glucosa.</li>
+<li>Balance de agua y minerales.</li>
+<li>Presión arterial.</li>
+<li>Metabolismo energético.</li>
+</ul>
+
+<h2 class="subtitulo">Enfermedades Relacionadas</h2>
+
+<p class="parrafo">
+Cuando las glándulas producen demasiadas o muy pocas hormonas pueden aparecer enfermedades endocrinas.
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Enfermedad</th>
+<th>Descripción</th>
+</tr>
+
+<tr>
+<td>Diabetes</td>
+<td>Alteración en la regulación de la glucosa.</td>
+</tr>
+
+<tr>
+<td>Hipotiroidismo</td>
+<td>Producción insuficiente de hormonas tiroideas.</td>
+</tr>
+
+<tr>
+<td>Hipertiroidismo</td>
+<td>Producción excesiva de hormonas tiroideas.</td>
+</tr>
+
+<tr>
+<td>Síndrome de Cushing</td>
+<td>Exceso de cortisol.</td>
+</tr>
+
+<tr>
+<td>Trastornos del crecimiento</td>
+<td>Alteraciones en la hormona del crecimiento.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Importancia para la Salud</h2>
+
+<p class="parrafo">
+El correcto funcionamiento del sistema endocrino es esencial para mantener la salud y el bienestar. Una alimentación equilibrada, el ejercicio físico, el descanso adecuado y los controles médicos periódicos ayudan a conservar el equilibrio hormonal.
+</p>
+
+<p class="parrafo">
+Comprender cómo funciona este sistema permite valorar la importancia de las hormonas en cada aspecto de la vida, desde el crecimiento y la energía hasta las emociones y la reproducción.
+</p>
+
+</div>
+
+</body>
+</html>

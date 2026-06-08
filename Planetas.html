@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Neurotransmisores</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.97);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.2rem,5vw,3.5rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:130px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s ease;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+
+    .tabla{
+        font-size:.9rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Neurotransmisores</h1>
+
+<p class="parrafo">
+Los neurotransmisores son sustancias químicas producidas por las neuronas que permiten la comunicación entre las células nerviosas mediante un proceso llamado sinapsis. Gracias a ellos, el sistema nervioso puede transmitir información de forma rápida y eficiente, controlando funciones como el movimiento, el aprendizaje, la memoria, las emociones, la atención y muchas actividades vitales del organismo.
+</p>
+
+<img src="planetas.jpg" alt="Neurotransmisores" class="Imagen">
+
+<div class="caja">
+<p>
+Los neurotransmisores actúan como mensajeros químicos que transportan señales entre neuronas, permitiendo que el cerebro y el sistema nervioso funcionen correctamente.
+</p>
+</div>
+
+<h2 class="subtitulo">¿Qué es una Sinapsis?</h2>
+
+<p class="parrafo">
+La sinapsis es el proceso mediante el cual una neurona transmite información a otra célula. Cuando un impulso nervioso llega al extremo de una neurona, se liberan neurotransmisores al espacio sináptico. Estas sustancias se unen a receptores de la siguiente neurona y permiten que la señal continúe su recorrido.
+</p>
+
+<p class="parrafo">
+Este mecanismo ocurre millones de veces por segundo en el cerebro humano y es fundamental para todas las actividades cognitivas y corporales.
+</p>
+
+<h2 class="subtitulo">Clasificación de los Neurotransmisores</h2>
+
+<p class="parrafo">
+Los neurotransmisores pueden clasificarse según el efecto que producen sobre las neuronas.
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Tipo</th>
+<th>Función</th>
+<th>Ejemplo</th>
+</tr>
+
+<tr>
+<td>Excitadores</td>
+<td>Estimulan la actividad neuronal.</td>
+<td>Glutamato</td>
+</tr>
+
+<tr>
+<td>Inhibidores</td>
+<td>Disminuyen la actividad neuronal.</td>
+<td>GABA</td>
+</tr>
+
+<tr>
+<td>Moduladores</td>
+<td>Ajustan o regulan respuestas neuronales.</td>
+<td>Dopamina, serotonina y noradrenalina</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Principales Neurotransmisores</h2>
+
+<h2 class="subtitulo">Dopamina</h2>
+
+<p class="parrafo">
+La dopamina está relacionada con la motivación, el placer, la recompensa y el control de los movimientos. Se libera cuando realizamos actividades satisfactorias o alcanzamos objetivos importantes.
+</p>
+
+<ul>
+<li>Participa en la motivación.</li>
+<li>Favorece el aprendizaje.</li>
+<li>Interviene en el control motor.</li>
+<li>Está relacionada con el sistema de recompensa cerebral.</li>
+</ul>
+
+<h2 class="subtitulo">Serotonina</h2>
+
+<p class="parrafo">
+La serotonina es un neurotransmisor que influye en el estado de ánimo, el sueño, el apetito y el bienestar emocional. Niveles adecuados contribuyen a mantener estabilidad emocional y sensación de tranquilidad.
+</p>
+
+<ul>
+<li>Regula el estado de ánimo.</li>
+<li>Participa en el sueño.</li>
+<li>Controla el apetito.</li>
+<li>Contribuye al bienestar emocional.</li>
+</ul>
+
+<h2 class="subtitulo">Acetilcolina</h2>
+
+<p class="parrafo">
+La acetilcolina es fundamental para la memoria, el aprendizaje y la contracción muscular. Fue uno de los primeros neurotransmisores descubiertos y tiene funciones importantes tanto en el cerebro como en el sistema nervioso periférico.
+</p>
+
+<ul>
+<li>Favorece la memoria.</li>
+<li>Participa en el aprendizaje.</li>
+<li>Permite la contracción de los músculos.</li>
+<li>Interviene en la atención.</li>
+</ul>
+
+<img src="planetas2.jpg" alt="Comunicación neuronal" class="imagen">
+
+<h2 class="subtitulo">GABA</h2>
+
+<p class="parrafo">
+El ácido gamma-aminobutírico (GABA) es el principal neurotransmisor inhibidor del sistema nervioso central. Su función consiste en reducir la actividad neuronal excesiva y mantener el equilibrio cerebral.
+</p>
+
+<ul>
+<li>Reduce la ansiedad.</li>
+<li>Favorece la relajación.</li>
+<li>Ayuda a controlar el estrés.</li>
+<li>Contribuye al sueño.</li>
+</ul>
+
+<h2 class="subtitulo">Glutamato</h2>
+
+<p class="parrafo">
+El glutamato es el principal neurotransmisor excitador del cerebro. Participa activamente en procesos de aprendizaje, memoria y desarrollo de conexiones neuronales.
+</p>
+
+<ul>
+<li>Facilita el aprendizaje.</li>
+<li>Interviene en la memoria.</li>
+<li>Favorece la plasticidad cerebral.</li>
+<li>Participa en la transmisión rápida de señales nerviosas.</li>
+</ul>
+
+<h2 class="subtitulo">Noradrenalina</h2>
+
+<p class="parrafo">
+La noradrenalina participa en la atención, la concentración y la respuesta ante situaciones de estrés. Ayuda al organismo a mantenerse alerta y preparado para reaccionar ante estímulos importantes.
+</p>
+
+<ul>
+<li>Aumenta la atención.</li>
+<li>Mejora la concentración.</li>
+<li>Participa en la respuesta al estrés.</li>
+<li>Favorece el estado de alerta.</li>
+</ul>
+
+<h2 class="subtitulo">Importancia de los Neurotransmisores</h2>
+
+<p class="parrafo">
+Los neurotransmisores son esenciales para el funcionamiento adecuado del sistema nervioso. Gracias a ellos podemos pensar, recordar, sentir emociones, movernos y responder al entorno. También participan en funciones automáticas como la respiración, la digestión y el ritmo cardíaco.
+</p>
+
+<p class="parrafo">
+El equilibrio entre los diferentes neurotransmisores es fundamental para mantener una buena salud física y mental.
+</p>
+
+<h2 class="subtitulo">Alteraciones de los Neurotransmisores</h2>
+
+<p class="parrafo">
+Cuando existe un desequilibrio en la producción o funcionamiento de los neurotransmisores pueden aparecer diversos trastornos neurológicos o psicológicos.
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Neurotransmisor</th>
+<th>Posibles Alteraciones</th>
+</tr>
+
+<tr>
+<td>Dopamina</td>
+<td>Parkinson, adicciones y esquizofrenia.</td>
+</tr>
+
+<tr>
+<td>Serotonina</td>
+<td>Depresión y ansiedad.</td>
+</tr>
+
+<tr>
+<td>GABA</td>
+<td>Ansiedad e insomnio.</td>
+</tr>
+
+<tr>
+<td>Acetilcolina</td>
+<td>Problemas de memoria y Alzheimer.</td>
+</tr>
+
+<tr>
+<td>Glutamato</td>
+<td>Convulsiones y daño neuronal.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Conclusión</h2>
+
+<p class="parrafo">
+Los neurotransmisores son sustancias químicas indispensables para la comunicación entre neuronas. Regulan procesos fundamentales como el aprendizaje, la memoria, las emociones, el movimiento y la conducta humana.
+</p>
+
+<p class="parrafo">
+Comprender su funcionamiento permite entender mejor cómo trabaja el cerebro y cómo diferentes alteraciones pueden afectar la salud mental y física. Mantener hábitos saludables, una buena alimentación, actividad física y descanso adecuado favorece el correcto funcionamiento de estos importantes mensajeros químicos.
+</p>
+
+</div>
+
+</body>
+</html>

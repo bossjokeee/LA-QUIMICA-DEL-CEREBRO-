@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Nervioso Periférico</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.97);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.2rem,5vw,3.5rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:130px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s ease;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+
+    .tabla{
+        font-size:.9rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Sistema Nervioso Periférico</h1>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico (SNP) es el conjunto de nervios y ganglios que se encuentran fuera del cerebro y la médula espinal. Su función principal es conectar el Sistema Nervioso Central con todas las partes del cuerpo, permitiendo la comunicación entre los órganos, músculos, glándulas y el cerebro.
+</p>
+
+<div class="caja">
+<p>
+Gracias al Sistema Nervioso Periférico podemos percibir estímulos, movernos voluntariamente y regular numerosas funciones automáticas esenciales para la vida.
+</p>
+</div>
+
+<h2 class="subtitulo">¿Qué es el Sistema Nervioso Periférico?</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico actúa como una extensa red de comunicación que transporta información desde el cuerpo hacia el cerebro y la médula espinal, y viceversa. Está formado por millones de fibras nerviosas que recorren prácticamente todo el organismo.
+</p>
+
+<p class="parrafo">
+Sin esta conexión sería imposible percibir el entorno, controlar los movimientos musculares o responder ante cambios internos y externos.
+</p>
+
+<img src="sistema solar2.jpg" alt="Sistema Nervioso Periférico" class="Imagen">
+
+<h2 class="subtitulo">Estructura del Sistema Nervioso Periférico</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico está compuesto por diferentes estructuras encargadas de transmitir impulsos nerviosos:
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Estructura</th>
+<th>Descripción</th>
+</tr>
+
+<tr>
+<td>Nervios Craneales</td>
+<td>12 pares de nervios que nacen directamente del encéfalo.</td>
+</tr>
+
+<tr>
+<td>Nervios Espinales</td>
+<td>31 pares de nervios que salen de la médula espinal.</td>
+</tr>
+
+<tr>
+<td>Ganglios Nerviosos</td>
+<td>Agrupaciones de cuerpos neuronales ubicadas fuera del sistema nervioso central.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Nervios Craneales</h2>
+
+<p class="parrafo">
+Los nervios craneales conectan directamente el cerebro con diferentes partes de la cabeza, cuello y algunos órganos internos. Son responsables de funciones como:
+</p>
+
+<ul>
+<li>La visión.</li>
+<li>La audición.</li>
+<li>El olfato.</li>
+<li>El gusto.</li>
+<li>Los movimientos faciales.</li>
+<li>La deglución.</li>
+</ul>
+
+<h2 class="subtitulo">Nervios Espinales</h2>
+
+<p class="parrafo">
+Los nervios espinales salen de la médula espinal y se distribuyen por todo el cuerpo. Transmiten información sensorial desde la piel, músculos y órganos hacia el sistema nervioso central, además de enviar órdenes motoras hacia los músculos.
+</p>
+
+<p class="parrafo">
+Existen 31 pares de nervios espinales distribuidos en regiones cervicales, torácicas, lumbares, sacras y coccígeas.
+</p>
+
+<h2 class="subtitulo">Ganglios Nerviosos</h2>
+
+<p class="parrafo">
+Los ganglios nerviosos son agrupaciones de cuerpos neuronales localizadas fuera del cerebro y la médula espinal. Funcionan como centros de relevo que ayudan a procesar y transmitir información nerviosa de manera eficiente.
+</p>
+
+<img src="sistema solar.jpg" alt="Nervios del cuerpo humano" class="imagen">
+
+<h2 class="subtitulo">Funciones del Sistema Nervioso Periférico</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico cumple numerosas funciones indispensables para la supervivencia y el funcionamiento normal del organismo:
+</p>
+
+<ul>
+<li>Recibir información del medio externo e interno.</li>
+<li>Transmitir señales sensoriales al cerebro y a la médula espinal.</li>
+<li>Enviar órdenes motoras a músculos y glándulas.</li>
+<li>Coordinar movimientos voluntarios.</li>
+<li>Regular actividades involuntarias.</li>
+<li>Participar en reflejos rápidos de protección.</li>
+</ul>
+
+<h2 class="subtitulo">Divisiones del Sistema Nervioso Periférico</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico se divide en dos grandes componentes:
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>División</th>
+<th>Función</th>
+</tr>
+
+<tr>
+<td>Sistema Nervioso Somático</td>
+<td>Controla movimientos voluntarios y transmite información sensorial.</td>
+</tr>
+
+<tr>
+<td>Sistema Nervioso Autónomo</td>
+<td>Regula funciones involuntarias del organismo.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Sistema Nervioso Somático</h2>
+
+<p class="parrafo">
+El sistema nervioso somático permite realizar acciones conscientes como caminar, escribir, correr o levantar objetos. También recoge información sensorial relacionada con el tacto, la temperatura, el dolor y la posición corporal.
+</p>
+
+<h2 class="subtitulo">Sistema Nervioso Autónomo</h2>
+
+<p class="parrafo">
+El sistema nervioso autónomo controla funciones que ocurren de manera automática sin intervención consciente.
+</p>
+
+<ul>
+<li>Frecuencia cardíaca.</li>
+<li>Respiración.</li>
+<li>Digestión.</li>
+<li>Presión arterial.</li>
+<li>Producción de saliva.</li>
+<li>Sudoración.</li>
+</ul>
+
+<p class="parrafo">
+A su vez, se divide en sistema simpático y sistema parasimpático, que trabajan juntos para mantener el equilibrio corporal.
+</p>
+
+<h2 class="subtitulo">Importancia del Sistema Nervioso Periférico</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico es esencial porque permite la comunicación entre el cerebro y el resto del cuerpo. Gracias a él podemos percibir estímulos, reaccionar ante peligros, movernos, aprender habilidades motoras y mantener el funcionamiento adecuado de órganos internos.
+</p>
+
+<p class="parrafo">
+Cada movimiento, sensación o respuesta corporal depende de la correcta transmisión de impulsos nerviosos a través de esta compleja red de nervios.
+</p>
+
+<h2 class="subtitulo">Enfermedades y Alteraciones</h2>
+
+<p class="parrafo">
+Cuando los nervios periféricos sufren daños pueden aparecer diferentes trastornos:
+</p>
+
+<ul>
+<li>Neuropatía periférica.</li>
+<li>Síndrome del túnel carpiano.</li>
+<li>Neuralgias.</li>
+<li>Lesiones traumáticas de nervios.</li>
+<li>Complicaciones neurológicas asociadas a la diabetes.</li>
+</ul>
+
+<p class="parrafo">
+Estos problemas pueden provocar dolor, pérdida de sensibilidad, debilidad muscular o dificultades para controlar ciertos movimientos.
+</p>
+
+<h2 class="subtitulo">Conclusión</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Periférico es una red compleja de nervios y ganglios que conecta el Sistema Nervioso Central con todo el organismo. Gracias a él podemos sentir, movernos, reaccionar ante estímulos y regular funciones vitales de manera eficiente.
+</p>
+
+<p class="parrafo">
+Su correcto funcionamiento es fundamental para la salud y la calidad de vida, ya que participa en prácticamente todas las actividades que realizamos diariamente.
+</p>
+
+</div>
+
+</body>
+</html>

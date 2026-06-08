@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Disfunción Hormonal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --fondo:#eef4f9;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.97);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.2rem,5vw,3.5rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:130px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+
+    .tabla{
+        font-size:.9rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Disfunción Hormonal</h1>
+
+<p class="parrafo">
+La disfunción hormonal ocurre cuando una o más hormonas se producen en exceso, en cantidad insuficiente o no actúan correctamente sobre los tejidos. Debido a que las hormonas regulan gran parte de las funciones corporales, cualquier alteración puede afectar el metabolismo, el crecimiento, la reproducción, el estado de ánimo y muchos otros procesos esenciales para la vida.
+</p>
+
+<img src="disfuncion hormonal.jpg" alt="Disfunción Hormonal" class="Imagen">
+
+<h2 class="subtitulo">¿Qué son las Hormonas?</h2>
+
+<p class="parrafo">
+Las hormonas son mensajeros químicos producidos por las glándulas endocrinas. Viajan a través del torrente sanguíneo y transmiten señales a diferentes órganos y tejidos para coordinar funciones específicas del organismo.
+</p>
+
+<div class="caja">
+<p>
+Las hormonas permiten que el cuerpo mantenga la homeostasis, es decir, el equilibrio interno necesario para funcionar correctamente.
+</p>
+</div>
+
+<p class="parrafo">
+Entre las funciones reguladas por las hormonas se encuentran:
+</p>
+
+<ul>
+<li>Metabolismo y control del peso corporal.</li>
+<li>Crecimiento y desarrollo.</li>
+<li>Reproducción y función sexual.</li>
+<li>Estado de ánimo y emociones.</li>
+<li>Sueño y niveles de energía.</li>
+<li>Presión arterial.</li>
+<li>Temperatura corporal.</li>
+<li>Regulación de glucosa y calcio.</li>
+</ul>
+
+<h2 class="subtitulo">Principales Glándulas Endocrinas</h2>
+
+<p class="parrafo">
+El sistema endocrino está formado por diversas glándulas especializadas que producen hormonas específicas.
+</p>
+
+<table class="tabla">
+<tr>
+<th>Glándula</th>
+<th>Función Principal</th>
+</tr>
+
+<tr>
+<td>Hipófisis</td>
+<td>Controla otras glándulas endocrinas.</td>
+</tr>
+
+<tr>
+<td>Tiroides</td>
+<td>Regula el metabolismo y la energía.</td>
+</tr>
+
+<tr>
+<td>Páncreas</td>
+<td>Controla los niveles de glucosa.</td>
+</tr>
+
+<tr>
+<td>Suprarrenales</td>
+<td>Participan en la respuesta al estrés.</td>
+</tr>
+
+<tr>
+<td>Ovarios y Testículos</td>
+<td>Regulan la reproducción y características sexuales.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Trastornos Tiroideos</h2>
+
+<p class="parrafo">
+La glándula tiroides produce hormonas que regulan el metabolismo. Cuando estas hormonas se alteran pueden aparecer enfermedades que afectan numerosas funciones del organismo.
+</p>
+
+<h2 class="subtitulo">Hipotiroidismo</h2>
+
+<p class="parrafo">
+El hipotiroidismo ocurre cuando la tiroides produce cantidades insuficientes de hormonas tiroideas. Esto provoca que el metabolismo funcione más lentamente.
+</p>
+
+<h3 style="color:#1f4e79;">Causas</h3>
+
+<ul>
+<li>Enfermedades autoinmunes.</li>
+<li>Deficiencia de yodo.</li>
+<li>Cirugía de la tiroides.</li>
+<li>Radioterapia.</li>
+<li>Algunos medicamentos.</li>
+</ul>
+
+<h3 style="color:#1f4e79;">Síntomas</h3>
+
+<ul>
+<li>Cansancio constante.</li>
+<li>Aumento de peso.</li>
+<li>Piel seca.</li>
+<li>Estreñimiento.</li>
+<li>Depresión.</li>
+<li>Caída del cabello.</li>
+<li>Intolerancia al frío.</li>
+</ul>
+
+<h3 style="color:#1f4e79;">Complicaciones</h3>
+
+<ul>
+<li>Colesterol elevado.</li>
+<li>Problemas cardiovasculares.</li>
+<li>Infertilidad.</li>
+<li>Mixedema en casos graves.</li>
+</ul>
+
+<h2 class="subtitulo">Hipertiroidismo</h2>
+
+<p class="parrafo">
+El hipertiroidismo ocurre cuando la glándula tiroides produce hormonas en exceso, acelerando el metabolismo corporal.
+</p>
+
+<h3 style="color:#1f4e79;">Síntomas</h3>
+
+<ul>
+<li>Pérdida de peso involuntaria.</li>
+<li>Nerviosismo.</li>
+<li>Temblor en las manos.</li>
+<li>Sudoración excesiva.</li>
+<li>Palpitaciones.</li>
+<li>Insomnio.</li>
+<li>Intolerancia al calor.</li>
+</ul>
+
+<img src="disfuncion hormonal2.jpg" alt="Hipotiroidismo e Hipertiroidismo" class="imagen">
+
+<h2 class="subtitulo">Diabetes Mellitus</h2>
+
+<p class="parrafo">
+La diabetes es una enfermedad hormonal relacionada con la insulina, hormona producida por el páncreas. Cuando el organismo no produce suficiente insulina o no la utiliza adecuadamente, aumentan los niveles de glucosa en la sangre.
+</p>
+
+<p class="parrafo">
+La diabetes puede provocar complicaciones en el corazón, riñones, ojos y sistema nervioso si no se controla adecuadamente.
+</p>
+
+<h2 class="subtitulo">Síndrome de Cushing</h2>
+
+<p class="parrafo">
+El síndrome de Cushing se produce cuando existe un exceso de cortisol, una hormona relacionada con el estrés. Entre sus síntomas destacan aumento de peso, debilidad muscular, hipertensión y cambios en la piel.
+</p>
+
+<h2 class="subtitulo">Importancia del Diagnóstico Temprano</h2>
+
+<p class="parrafo">
+Muchas enfermedades hormonales pueden controlarse eficazmente si se detectan a tiempo. Los análisis de sangre, estudios hormonales y evaluaciones médicas permiten identificar alteraciones antes de que aparezcan complicaciones graves.
+</p>
+
+<p class="parrafo">
+Consultar a un profesional de la salud ante síntomas persistentes es fundamental para mantener el equilibrio hormonal y la calidad de vida.
+</p>
+
+<h2 class="subtitulo">Prevención y Hábitos Saludables</h2>
+
+<p class="parrafo">
+Aunque algunas alteraciones hormonales tienen origen genético o autoinmune, mantener hábitos saludables ayuda a proteger el sistema endocrino:
+</p>
+
+<ul>
+<li>Alimentación equilibrada.</li>
+<li>Actividad física regular.</li>
+<li>Dormir entre 7 y 9 horas diarias.</li>
+<li>Controlar el estrés.</li>
+<li>Evitar el consumo excesivo de alcohol y tabaco.</li>
+<li>Realizar revisiones médicas periódicas.</li>
+</ul>
+
+</div>
+
+</body>
+</html>

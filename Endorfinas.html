@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Endorfinas</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.93),rgba(255,255,255,.93)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.97);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.2rem,5vw,3.5rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:130px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s ease;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Endorfinas</h1>
+
+<p class="parrafo">
+Las endorfinas son sustancias químicas producidas de forma natural por el cuerpo humano. Son conocidas como las "hormonas de la felicidad" porque ayudan a generar sensaciones de bienestar, placer y tranquilidad. Además, funcionan como analgésicos naturales, ya que disminuyen la percepción del dolor y ayudan a enfrentar situaciones de estrés.
+</p>
+
+<img src="Endorfinas.jpg" alt="Endorfinas" class="Imagen">
+
+<p class="parrafo">
+Estas sustancias son fundamentales para el funcionamiento adecuado del organismo y desempeñan un papel importante en la salud física, emocional y mental de las personas. Gracias a ellas, el cuerpo puede responder mejor a situaciones difíciles y mantener un equilibrio emocional saludable.
+</p>
+
+<h2 class="subtitulo">¿Qué son las Endorfinas?</h2>
+
+<p class="parrafo">
+Las endorfinas son neurotransmisores producidos principalmente por el cerebro y la glándula pituitaria o hipófisis. Su nombre proviene de las palabras "endógeno" y "morfina", ya que actúan de manera similar a este medicamento para aliviar el dolor, pero son producidas naturalmente por el organismo.
+</p>
+
+<p class="parrafo">
+Su función principal consiste en transmitir señales entre las neuronas y participar en la regulación del dolor, las emociones, el estado de ánimo y diversas funciones fisiológicas.
+</p>
+
+<div class="caja">
+<p>
+Las endorfinas forman parte del sistema natural de defensa del cuerpo, ayudando a reducir el dolor y promoviendo sensaciones de bienestar y satisfacción.
+</p>
+</div>
+
+<img src="Endorfinas2.jpg" alt="Producción de Endorfinas" class="imagen">
+
+<h2 class="subtitulo">Funciones de las Endorfinas</h2>
+
+<p class="parrafo">
+Las endorfinas cumplen múltiples funciones importantes para el organismo:
+</p>
+
+<ul>
+<li><strong>Reducen el dolor:</strong> actúan como analgésicos naturales disminuyendo la sensación dolorosa.</li>
+
+<li><strong>Mejoran el estado de ánimo:</strong> generan sentimientos de felicidad, optimismo y bienestar.</li>
+
+<li><strong>Disminuyen el estrés:</strong> ayudan a controlar las respuestas emocionales ante situaciones difíciles.</li>
+
+<li><strong>Favorecen la relajación:</strong> permiten recuperar el equilibrio después de esfuerzos físicos o emocionales.</li>
+
+<li><strong>Fortalecen el sistema inmunológico:</strong> contribuyen indirectamente al funcionamiento adecuado de las defensas del organismo.</li>
+
+<li><strong>Mejoran la calidad del sueño:</strong> favorecen la relajación y el descanso.</li>
+</ul>
+
+<h2 class="subtitulo">¿Cómo se Producen?</h2>
+
+<p class="parrafo">
+La liberación de endorfinas puede ocurrir en diferentes situaciones. El organismo las produce como respuesta natural ante ciertos estímulos físicos y emocionales.
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Actividad</th>
+<th>Efecto</th>
+</tr>
+
+<tr>
+<td>Ejercicio físico</td>
+<td>Aumenta significativamente la producción de endorfinas.</td>
+</tr>
+
+<tr>
+<td>Reír</td>
+<td>Genera bienestar y disminuye el estrés.</td>
+</tr>
+
+<tr>
+<td>Escuchar música</td>
+<td>Estimula emociones positivas.</td>
+</tr>
+
+<tr>
+<td>Convivencia social</td>
+<td>Favorece sentimientos de felicidad y pertenencia.</td>
+</tr>
+
+<tr>
+<td>Meditación</td>
+<td>Reduce la ansiedad y mejora el estado emocional.</td>
+</tr>
+
+<tr>
+<td>Lograr objetivos</td>
+<td>Produce satisfacción y sensación de recompensa.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Relación con el Cerebro</h2>
+
+<p class="parrafo">
+Las endorfinas interactúan con receptores específicos del sistema nervioso llamados receptores opioides. Cuando se unen a estos receptores, disminuyen la transmisión de señales de dolor y generan sensaciones placenteras.
+</p>
+
+<p class="parrafo">
+Este mecanismo permite que el organismo soporte mejor situaciones de esfuerzo físico intenso, estrés o dolor temporal.
+</p>
+
+<h2 class="subtitulo">Beneficios para la Salud</h2>
+
+<p class="parrafo">
+Mantener niveles adecuados de endorfinas puede proporcionar numerosos beneficios:
+</p>
+
+<ul>
+<li>Mayor bienestar emocional.</li>
+<li>Reducción de la ansiedad.</li>
+<li>Disminución del estrés.</li>
+<li>Mejor capacidad para enfrentar dificultades.</li>
+<li>Mayor motivación.</li>
+<li>Fortalecimiento del sistema inmunológico.</li>
+<li>Mejor calidad del sueño.</li>
+<li>Mayor sensación de energía.</li>
+</ul>
+
+<h2 class="subtitulo">Endorfinas y Actividad Física</h2>
+
+<p class="parrafo">
+Uno de los métodos más conocidos para estimular la producción de endorfinas es el ejercicio físico. Durante actividades como correr, caminar, nadar o practicar deportes, el cerebro libera estas sustancias para ayudar al cuerpo a adaptarse al esfuerzo.
+</p>
+
+<p class="parrafo">
+Este fenómeno es conocido como "euforia del corredor" o <em>runner's high</em>, una sensación de felicidad y satisfacción que muchas personas experimentan después de realizar actividad física intensa.
+</p>
+
+<img src="Endorfinas3.jpg" alt="Beneficios de las Endorfinas" class="imagen">
+
+<h2 class="subtitulo">Importancia para la Salud Mental</h2>
+
+<p class="parrafo">
+Las endorfinas desempeñan un papel fundamental en la salud mental porque ayudan a regular las emociones y mejorar el estado de ánimo. Su adecuada producción puede contribuir a prevenir problemas relacionados con el estrés, la ansiedad y la depresión.
+</p>
+
+<p class="parrafo">
+Por esta razón, muchas recomendaciones para mejorar el bienestar emocional incluyen actividades que estimulan naturalmente la liberación de endorfinas.
+</p>
+
+<h2 class="subtitulo">Conclusión</h2>
+
+<p class="parrafo">
+Las endorfinas son sustancias producidas naturalmente por el organismo que desempeñan un papel esencial en la salud física y emocional. Su capacidad para reducir el dolor, generar bienestar y disminuir el estrés las convierte en elementos indispensables para el equilibrio del cuerpo y la mente.
+</p>
+
+<p class="parrafo">
+Mantener hábitos saludables como realizar ejercicio, dormir adecuadamente, convivir con otras personas, escuchar música y practicar actividades recreativas favorece su producción y contribuye a una vida más saludable, activa y feliz.
+</p>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Nervioso Central</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --azul:#1f4e79;
+    --azul-claro:#5b9bd5;
+    --texto:#2c3e50;
+    --blanco:#ffffff;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    linear-gradient(rgba(255,255,255,.94),rgba(255,255,255,.94)),
+    url('fondo1.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:var(--texto);
+    padding:40px 20px;
+    line-height:1.8;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,.98);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.titulo{
+    text-align:center;
+    color:var(--azul);
+    font-size:clamp(2.3rem,5vw,3.8rem);
+    margin-bottom:30px;
+}
+
+.titulo::after{
+    content:"";
+    display:block;
+    width:140px;
+    height:4px;
+    margin:15px auto;
+    background:linear-gradient(90deg,var(--azul),var(--azul-claro));
+    border-radius:10px;
+}
+
+.subtitulo{
+    color:var(--azul);
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:1.8rem;
+    border-left:5px solid var(--azul-claro);
+    padding-left:15px;
+}
+
+.parrafo{
+    font-size:1.15rem;
+    text-align:justify;
+    margin-bottom:20px;
+    color:#34495e;
+}
+
+.imagen,
+.Imagen{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    margin:30px auto;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+    transition:.4s ease;
+}
+
+.imagen:hover,
+.Imagen:hover{
+    transform:scale(1.02);
+}
+
+img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+}
+
+.caja{
+    background:#f5f9fd;
+    border-left:6px solid var(--azul);
+    padding:20px;
+    margin:25px 0;
+    border-radius:12px;
+}
+
+ul{
+    margin:15px 0 25px 40px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.tabla th{
+    background:var(--azul);
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    padding:12px;
+    border:1px solid #d9e6f2;
+}
+
+.tabla tr:nth-child(even){
+    background:#f7fbff;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px 10px;
+    }
+
+    .contenedor{
+        padding:25px;
+    }
+
+    .titulo{
+        font-size:2rem;
+    }
+
+    .subtitulo{
+        font-size:1.4rem;
+    }
+
+    .parrafo{
+        font-size:1rem;
+    }
+
+    .tabla{
+        font-size:.9rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1 class="titulo">Sistema Nervioso Central</h1>
+
+<p class="parrafo">
+El Sistema Nervioso Central (SNC) es el centro de control y procesamiento de toda la información del organismo. Se encarga de recibir estímulos provenientes del entorno y del interior del cuerpo, analizarlos, interpretarlos y generar respuestas adecuadas. Gracias a él podemos pensar, aprender, recordar, sentir emociones, movernos y mantener funciones vitales indispensables para la vida.
+</p>
+
+<img src="galaxia.jpg" alt="Sistema Nervioso Central" class="Imagen">
+
+<div class="caja">
+<p>
+El Sistema Nervioso Central funciona como una gran red de control que coordina todas las actividades corporales y permite la interacción con el entorno.
+</p>
+</div>
+
+<h2 class="subtitulo">¿Qué es el Sistema Nervioso Central?</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Central está formado por el encéfalo y la médula espinal. Estas estructuras reciben información procedente de los órganos de los sentidos y del Sistema Nervioso Periférico, la procesan y generan respuestas que permiten el funcionamiento adecuado del organismo.
+</p>
+
+<p class="parrafo">
+Su importancia es fundamental porque controla tanto las funciones voluntarias, como caminar o escribir, como las involuntarias, por ejemplo la respiración, la circulación sanguínea y la digestión.
+</p>
+
+<h2 class="subtitulo">Funciones Principales</h2>
+
+<ul>
+<li>Recibir información de los órganos de los sentidos.</li>
+<li>Procesar y analizar estímulos internos y externos.</li>
+<li>Coordinar movimientos voluntarios e involuntarios.</li>
+<li>Controlar funciones vitales del organismo.</li>
+<li>Participar en el pensamiento y el razonamiento.</li>
+<li>Almacenar recuerdos y experiencias.</li>
+<li>Regular emociones y comportamientos.</li>
+<li>Permitir el aprendizaje y la toma de decisiones.</li>
+</ul>
+
+<h2 class="subtitulo">Estructura del Sistema Nervioso Central</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Central está compuesto por dos estructuras principales:
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Componente</th>
+<th>Función Principal</th>
+</tr>
+
+<tr>
+<td>Encéfalo</td>
+<td>Procesa información y coordina funciones corporales y cognitivas.</td>
+</tr>
+
+<tr>
+<td>Médula Espinal</td>
+<td>Transmite impulsos nerviosos entre el cerebro y el resto del cuerpo.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Encéfalo</h2>
+
+<p class="parrafo">
+El encéfalo se encuentra protegido por el cráneo y representa el órgano más complejo del sistema nervioso. Está formado por varias estructuras especializadas que trabajan de manera coordinada.
+</p>
+
+<h2 class="subtitulo">Cerebro</h2>
+
+<p class="parrafo">
+El cerebro es la estructura más grande del encéfalo y controla la mayoría de las funciones conscientes.
+</p>
+
+<ul>
+<li>Pensamiento.</li>
+<li>Memoria.</li>
+<li>Lenguaje.</li>
+<li>Aprendizaje.</li>
+<li>Movimientos voluntarios.</li>
+<li>Interpretación de estímulos sensoriales.</li>
+<li>Emociones y conducta.</li>
+</ul>
+
+<p class="parrafo">
+Está dividido en dos hemisferios cerebrales que se comunican mediante una estructura llamada cuerpo calloso.
+</p>
+
+<h2 class="subtitulo">Cerebelo</h2>
+
+<p class="parrafo">
+El cerebelo se localiza en la parte posterior e inferior del encéfalo. Su función principal es coordinar los movimientos y mantener el equilibrio corporal.
+</p>
+
+<ul>
+<li>Coordina la postura.</li>
+<li>Controla la precisión de los movimientos.</li>
+<li>Participa en el aprendizaje motor.</li>
+<li>Ayuda a mantener el equilibrio.</li>
+</ul>
+
+<h2 class="subtitulo">Tronco Encefálico</h2>
+
+<p class="parrafo">
+El tronco encefálico conecta el cerebro con la médula espinal y controla funciones automáticas esenciales para la supervivencia.
+</p>
+
+<ul>
+<li>Respiración.</li>
+<li>Frecuencia cardíaca.</li>
+<li>Presión arterial.</li>
+<li>Deglución.</li>
+<li>Reflejos básicos.</li>
+</ul>
+
+<img src="galaxia2.jpg" alt="Partes del Sistema Nervioso Central" class="imagen">
+
+<h2 class="subtitulo">Médula Espinal</h2>
+
+<p class="parrafo">
+La médula espinal es un largo cordón nervioso protegido por la columna vertebral. Se extiende desde la base del encéfalo hasta la región lumbar y constituye la principal vía de comunicación entre el cerebro y el resto del cuerpo.
+</p>
+
+<p class="parrafo">
+Sus funciones principales son:
+</p>
+
+<ul>
+<li>Transmitir impulsos nerviosos.</li>
+<li>Coordinar reflejos rápidos.</li>
+<li>Comunicar el encéfalo con músculos y órganos.</li>
+<li>Procesar información sensorial básica.</li>
+</ul>
+
+<h2 class="subtitulo">Protección del Sistema Nervioso Central</h2>
+
+<p class="parrafo">
+Debido a su importancia, el Sistema Nervioso Central cuenta con varias estructuras protectoras:
+</p>
+
+<table class="tabla">
+
+<tr>
+<th>Estructura Protectora</th>
+<th>Función</th>
+</tr>
+
+<tr>
+<td>Cráneo</td>
+<td>Protege al encéfalo de golpes y lesiones.</td>
+</tr>
+
+<tr>
+<td>Columna Vertebral</td>
+<td>Protege la médula espinal.</td>
+</tr>
+
+<tr>
+<td>Meninges</td>
+<td>Membranas que envuelven y protegen el SNC.</td>
+</tr>
+
+<tr>
+<td>Líquido Cefalorraquídeo</td>
+<td>Amortigua impactos y nutre el tejido nervioso.</td>
+</tr>
+
+</table>
+
+<h2 class="subtitulo">Importancia en la Vida Diaria</h2>
+
+<p class="parrafo">
+Cada acción que realizamos depende del Sistema Nervioso Central. Desde actividades simples como caminar o hablar hasta procesos complejos como resolver problemas matemáticos o recordar experiencias, todo requiere la participación coordinada del encéfalo y la médula espinal.
+</p>
+
+<p class="parrafo">
+También permite interpretar información sensorial, controlar emociones y adaptarse constantemente a los cambios del entorno.
+</p>
+
+<h2 class="subtitulo">Enfermedades y Alteraciones</h2>
+
+<p class="parrafo">
+Diversas enfermedades pueden afectar el funcionamiento del Sistema Nervioso Central:
+</p>
+
+<ul>
+<li>Accidente cerebrovascular (ACV).</li>
+<li>Alzheimer.</li>
+<li>Parkinson.</li>
+<li>Epilepsia.</li>
+<li>Esclerosis múltiple.</li>
+<li>Meningitis.</li>
+<li>Tumores cerebrales.</li>
+</ul>
+
+<p class="parrafo">
+Estas alteraciones pueden afectar la memoria, el movimiento, el lenguaje, la percepción o las funciones vitales dependiendo de la zona comprometida.
+</p>
+
+<h2 class="subtitulo">Conclusión</h2>
+
+<p class="parrafo">
+El Sistema Nervioso Central está formado por el encéfalo y la médula espinal. Constituye el principal centro de control del organismo, ya que recibe información, la procesa y coordina las respuestas necesarias para el funcionamiento del cuerpo.
+</p>
+
+<p class="parrafo">
+Gracias a este sistema podemos pensar, aprender, recordar, movernos, sentir emociones y mantener funciones vitales como la respiración y el ritmo cardíaco. Su correcto funcionamiento es indispensable para la vida y la salud integral del ser humano.
+</p>
+
+</div>
+
+</body>
+</html>
